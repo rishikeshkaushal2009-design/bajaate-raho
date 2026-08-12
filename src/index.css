@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@layer utilities {
+  @keyframes marquee {
+    0% {
+      transform: translateX(0%);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+  @keyframes spinSlow {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  .animate-marquee {
+    display: inline-block;
+    animation: marquee 16s linear infinite;
+  }
+
+  .animate-spin-slow {
+    animation: spinSlow 6s linear infinite;
+  }
+
+  /* Atmospheric / Immersive Media Design Theme Classes */
+  .bg-theme-dark {
+    background-color: #120e0b;
+  }
+
+  .atmosphere-bg {
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle at 50% 20%, #633211 0%, transparent 70%),
+                radial-gradient(circle at 15% 75%, #d97706 0%, transparent 45%),
+                radial-gradient(circle at 85% 85%, #7c3aed 0%, transparent 50%);
+    filter: blur(90px);
+    opacity: 0.45;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .desk-lamp-glow {
+    position: fixed;
+    top: -100px;
+    right: 10%;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(251, 191, 36, 0.22) 0%, rgba(217, 119, 6, 0.08) 45%, transparent 70%);
+    filter: blur(60px);
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .noise-bg {
+    position: fixed;
+    inset: 0;
+    opacity: 0.045;
+    pointer-events: none;
+    z-index: 1;
+    background-image: url('data:image/svg+xml,%3Csvg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"%3E%3Cfilter id="noiseFilter"%3E%3CfeTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/%3E%3C/filter%3E%3Crect width="100%25" height="100%25" filter="url(%23noiseFilter)"/%3E%3C/svg%3E');
+  }
+
+  .glass-card {
+    background: rgba(26, 20, 16, 0.65);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 24px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  }
+
+  /* Wall Painting Canvas Textures */
+  .wall-texture-brick {
+    background-color: #261914;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 0),
+                      linear-gradient(to right, rgba(0,0,0,0.3) 1px, transparent 1px),
+                      linear-gradient(to bottom, rgba(0,0,0,0.3) 1px, transparent 1px);
+    background-size: 24px 24px, 48px 24px, 48px 24px;
+  }
+
+  .wall-texture-chalkboard {
+    background-color: #111d17;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 0);
+    background-size: 16px 16px;
+  }
+
+  .wall-texture-plaster {
+    background-color: #1e1b18;
+    background-image: radial-gradient(rgba(217, 119, 6, 0.06) 1px, transparent 0);
+    background-size: 20px 20px;
+  }
+
+  .wall-texture-wood {
+    background-color: #2b1a11;
+    background-image: repeating-linear-gradient(0deg, transparent, transparent 19px, rgba(0, 0, 0, 0.25) 20px);
+  }
+
+  .radio-dial-knob {
+    background: conic-gradient(from 180deg at 50% 50%, #1a0f0a 0deg, #2a1a14 90deg, #1a0f0a 180deg, #2a1a14 270deg, #1a0f0a 360deg);
+    box-shadow: inset 0 0 40px rgba(0,0,0,0.8), 0 0 50px rgba(217, 119, 6, 0.25);
+  }
+}

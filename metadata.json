@@ -1,0 +1,8 @@
+{
+  "name": " बजाते रहो! ",
+  "description": "A deeply nostalgic Indian FM radio and retro cassette player experience featuring 93.5 Red FM vibes, interactive boombox, radio frequency tuner, and classic Bollywood playlist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
